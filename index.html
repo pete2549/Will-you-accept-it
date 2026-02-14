@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine?</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container" id="question-container">
+        <h1 class="question-text">Will you accept it?</h1>
+        <div class="buttons">
+            <button id="yes-btn" class="btn yes-btn">Yes</button>
+            <button id="no-btn" class="btn no-btn">No</button>
+        </div>
+    </div>
+
+    <div class="container hidden" id="flower-container">
+        <h1 class="flower-text">Yay! ❤️ Happy Valentine's Day! 🌹</h1>
+        <div class="flowers">
+            <!-- Simple CSS/SVG flowers or an image placeholder -->
+            <div class="flower">
+                <div class="petal"></div>
+                <div class="petal"></div>
+                <div class="petal"></div>
+                <div class="petal"></div>
+                <div class="center"></div>
+            </div>
+             <div class="flower" style="animation-delay: 0.5s; transform: scale(0.8) translate(50px, 20px);">
+                <div class="petal" style="background: #ff69b4;"></div>
+                <div class="petal" style="background: #ff69b4;"></div>
+                <div class="petal" style="background: #ff69b4;"></div>
+                <div class="petal" style="background: #ff69b4;"></div>
+                <div class="center"></div>
+            </div>
+             <div class="flower" style="animation-delay: 1s; transform: scale(0.9) translate(-50px, 30px);">
+                <div class="petal" style="background: #ff1493;"></div>
+                <div class="petal" style="background: #ff1493;"></div>
+                <div class="petal" style="background: #ff1493;"></div>
+                <div class="petal" style="background: #ff1493;"></div>
+                <div class="center"></div>
+            </div>
+        </div>
+        <p class="love-message">Here represent my love for you! 💖</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
